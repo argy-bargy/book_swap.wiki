@@ -25,7 +25,6 @@
 - Create MVP
 - Deploy app (heroku)
 - Setup CICD (travis)
-- Choose tech stack
 - Setup the frameworks/dev environment
 - Diagramming/planning architecture
 
