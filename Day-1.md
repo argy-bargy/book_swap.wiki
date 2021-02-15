@@ -34,9 +34,9 @@
 - [Different tech stacks](https://fullscale.io/blog/top-5-tech-stacks/)
 
 ## Roles:
-Cathal R
-Chris S
-Aman T
-Kiki H
-Natasha C
-Will L
+- Cathal R
+- Chris S
+- Aman T
+- Kiki H
+- Natasha C
+- Will L
