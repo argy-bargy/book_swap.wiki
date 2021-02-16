@@ -34,9 +34,9 @@ Bootstrap menu top right
 **Linking Bootstrap with React**
 
 ## Roles:
-Cathal - S
-Chris - L
-Aman - C
-Kiki - T
-Natasha - R
+Cathal - S\
+Chris - L\
+Aman - C\
+Kiki - T\
+Natasha - R\
 Will - H
