@@ -10,9 +10,9 @@
 * Connect react and bootstrap 
 
 ## Division of tasks:
-* Node/Express back end - 
-* React front end - 
-* HTML/CSS/Bootstrap front end - 
+* Node/Express back end - CW & W : W & N
+* React front end - A & K : K & CW
+* Dev ops - CL & N : CL & AMAN
 
 ## Lessons Learned:
 
