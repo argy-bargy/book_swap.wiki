@@ -1,11 +1,13 @@
+## Morning meetup decisions:
+* Reduced scope of MVP 
+* Trying to merge the backend and frontend 
+
 ## Sprint objective:
 * Create MVP Create a post advertising a book (with location) Remove a book from your shelf (behalf of requester ringing you) View a list of all posts advertising books
 * Deploy app (heroku)
 * Setup CICD (travis)
-* Select idea
-* Choose tech stack
-* Setup the frameworks/dev environment
-* Diagramming/planning architecture
+* Join backend and frontend 
+* Connect react and bootstrap 
 
 ## Division of tasks:
 * Node/Express back end - 
@@ -14,15 +16,9 @@
 
 ## Lessons Learned:
 
-
-
-
 ## Things to improve:
 
-
-
 ## Over-runs:
-
 
 **Linking Bootstrap with React**
 
