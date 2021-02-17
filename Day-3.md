@@ -12,7 +12,7 @@
 ## Division of tasks:
 * Node/Express back end - CW & W : W & N
 * React front end - A & K : K & CW
-* Dev ops - CL & N : CL & AMAN
+* Dev ops - CL & N : CL & A
 
 ## Lessons Learned:
 
