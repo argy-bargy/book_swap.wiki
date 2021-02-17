@@ -15,11 +15,10 @@
 ## Lessons Learned:
 
 
-Run `npm install`
+
 
 ## Things to improve:
-React - something to be aware of, avoid using refs (may need refactoring later)
-Bootstrap menu top right
+
 
 
 ## Over-runs:
