@@ -20,9 +20,9 @@ We didn't really have an official retro today. We have and are continuing to wor
 - Tidy up styling and check code quality
 
 ## Roles:
-Cathal
-Chris
-Aman
-Kiki
-Natasha - R
+Cathal\
+Chris\
+Aman\
+Kiki\
+Natasha - R\
 Will
